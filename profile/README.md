@@ -1,19 +1,24 @@
 # PenguSoftech
 
-**Building intelligent software products.**
+**Software & AI Product Studio**
 
-PenguSoftech is a software and AI product studio focused on building practical, scalable and mission-oriented digital products.
+We build practical, scalable and mission-oriented software products.
 
 ## Products
 
 ### TactiCS
 
-Tactical knowledge and operational awareness platform.
+A tactical knowledge and operational awareness platform designed to make learning, discovering and applying tactical concepts more accessible.
 
-More products coming soon.
+More products are currently under development.
+
+## Vision
+
+To create intelligent products that solve meaningful real-world problems through software, artificial intelligence and thoughtful engineering.
 
 ## Philosophy
 
-- Build products.
-- Solve real problems.
-- Create long-term value.
+- Build products, not projects.
+- Focus on long-term value.
+- Keep systems simple.
+- Learn continuously.
