@@ -22,3 +22,9 @@ To create intelligent products that solve meaningful real-world problems through
 - Focus on long-term value.
 - Keep systems simple.
 - Learn continuously.
+
+## Approach
+
+PenguSoftech develops and owns products designed for long-term value creation.
+
+We focus on building products rather than selling development hours.
